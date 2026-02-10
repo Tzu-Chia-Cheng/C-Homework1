@@ -7,7 +7,6 @@ using namespace std;
 #define COIN_TYPE_AMOUNT ( 4 )
 
 BOOL isMoneyInputValid( const string InputDataCheck ) {
-	INT nStartCheckIndex = 0;
 	const INT nDoubleDigit = 2;
 
 	if( InputDataCheck.empty() ) {
@@ -30,8 +29,8 @@ BOOL isMoneyInputValid( const string InputDataCheck ) {
 		}
 	}
 
-	for( nStartCheckIndex; nStartCheckIndex < InputDataCheck.length(); nStartCheckIndex++ ) {
-		if( !isdigit( InputDataCheck[ nStartCheckIndex ] ) ) {
+	for( INT nCheckIndex = 0; nCheckIndex < InputDataCheck.length(); nCheckIndex++ ) {
+		if( !isdigit( InputDataCheck[ nCheckIndex ] ) ) {
 			return FALSE;
 		}
 	}

@@ -5,7 +5,6 @@
 using namespace std;
 
 BOOL isUserInputValid( const string InputDataCheck ) {
-	INT nStartCheckIndex = 0;
 	const INT nDoubleDigit = 2;
 
 	if ( InputDataCheck.empty() ) {
@@ -27,9 +26,9 @@ BOOL isUserInputValid( const string InputDataCheck ) {
 		}
 	}
 
-	for ( nStartCheckIndex; nStartCheckIndex < InputDataCheck.length(); nStartCheckIndex++ ) {
+	for ( INT nCheckIndex = 0; nCheckIndex < InputDataCheck.length(); nCheckIndex++ ) {
 		INT nMaxTerm = 20;
-		if ( !isdigit( InputDataCheck[ nStartCheckIndex ] ) ) {
+		if ( !isdigit( InputDataCheck[ nCheckIndex ] ) ) {
 			return FALSE;
 		}
 		else if( stoi( InputDataCheck ) > nMaxTerm ) {

@@ -31,8 +31,8 @@ BOOL isUserInputValid( const string InputDataCheck ) {
 		}
 	}
 
-	for ( nStartCheckIndex; nStartCheckIndex < InputDataCheck.length(); nStartCheckIndex++ ) {
-		if ( !isdigit( InputDataCheck[ nStartCheckIndex ] ) ) {
+	for ( INT nCheckIndex = nStartCheckIndex; nCheckIndex < InputDataCheck.length(); nCheckIndex++ ) {
+		if ( !isdigit( InputDataCheck[ nCheckIndex ] ) ) {
 			return FALSE;
 		}
 	}
